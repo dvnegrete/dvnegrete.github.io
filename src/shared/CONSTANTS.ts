@@ -119,7 +119,7 @@ export const TECNOLOGYS = {
     },
     GitHubActions: {
         name: "GitHub Actions",
-        url: "https://cdn.simpleicons.org/githubactions/2088FF"
+        url: "https://cdn.simpleicons.org/githubactions/black"
     },
     Docker: {
         name: "Docker",
