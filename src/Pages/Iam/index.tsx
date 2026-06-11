@@ -42,26 +42,24 @@ export const Iam = () => {
     return (
         <section className='section__Iam'>
             <figure>
-                <img className='animate__animated animate__backInUp' 
+                <img className='animate__animated animate__backInUp'
                     src="https://github-personal-dvn.s3.us-east-2.amazonaws.com/img/dev-me.jpg" alt="" />
             </figure>
             <div className="container__Iam animate__animated animate__backInRight">
 
-                <p>Entusiasta de la tecnología, y desde hace {timeInTechnology()} años estoy involucrado de una manera u otra en ella. Tengo estudios truncos de Licenciatura en Ciencias de la Informática. </p>
+                <p>Full Stack Developer con <span className='container__Iam--span'>{timeOfDeveloper()}</span> de experiencia construyendo productos web con TypeScript, React y Node.js. He trabajado en entornos financieros (Citibanamex), plataformas institucionales y proyectos propios, aplicando siempre <span className='container__Iam--span'>Clean Architecture</span>, principios SOLID y metodologías Scrum en equipos colaborativos.</p>
 
-                <p><span className='container__Iam--span'>Full Stack Developer</span> con {timeOfDeveloper()} de experiencia en el ecosistema JavaScript/TypeScript. Aplico <span className='container__Iam--span'>Clean Architecture</span> y principios SOLID para escribir código mantenible y bien estructurado, trabajando bajo metodologías Scrum en entornos colaborativos de equipo. Integro activamente herramientas de IA como <span className='container__Iam--span'>Claude Code</span> en mi flujo de desarrollo diario.</p>
+                <p>Formación en Ciencias de la Informática (IPN UPIICSA) y certificación  <span className='container__Iam--span'>Microsoft Azure Fundamentals (AZ-900)</span>. Llevo <span className='container__Iam--span'>{timeInTechnology()} años</span> involucrado en tecnología, desde proyectos personales hasta productos en producción.</p>
 
-                <p>Comencé desarrollando proyectos personales de práctica (Wikiclone, Calculadoras, Platzi Video, Comparador de Streaming, etc.) en paralelo al sitio web del CECATI 13, proyecto que desarrollé en solitario y donde pude pulir mi habilidad con <span className='container__Iam--span'>JavaScript</span> y construir fundamentos sólidos de HTML y CSS. </p>
+                <p>Comencé con el sitio web del  <span className='container__Iam--span'>CECATI 13</span>, proyecto que desarrollé en solitario y donde consolidé fundamentos sólidos de JavaScript, HTML y CSS. Esa experiencia me llevó a trabajar en <span className='container__Iam--span'>Agile Thought</span>, asignado la mayor parte del tiempo a proyectos en <span className='container__Iam--span'>Citibanamex Empresarial</span>, donde colaboré en equipos Frontend con estándares exigentes de calidad: testing con Jest (100% coverage), CI/CD con Jenkins, code reviews y flujos Scrum completos usando las herramientas Atlassian (JIRA, Confluence, Bitbucket).</p>
 
-                <p>Trabajé en Agile Thought, asignado la mayor parte del tiempo a proyectos en <span className='container__Iam--span'>Citibanamex Empresarial</span>, donde colaboré en equipos de desarrollo de software en roles tanto de Frontend como de Backend. Usamos herramientas de gestión de Atlassian (JIRA, Confluence, Bitbucket) y flujos de trabajo Scrum en todo el ciclo de desarrollo.</p>
+                <p>En el Frontend he trabajado con <span className='container__Iam--span'>React, Vue.js y Angular</span>, adaptándome a las necesidades de cada proyecto. Utilizo <span className='container__Iam--span'>TypeScript</span> en todos los proyectos posibles, y también trabajo con Astro para sitios orientados a contenido y StencilJS para Web Components.</p>
 
-                <p>En el Frontend he trabajado con <span className='container__Iam--span'>React, Vue.js y Angular</span>, adaptándome a las necesidades de cada proyecto. Procuro utilizar <span className='container__Iam--span'>TypeScript</span> en todos los proyectos posibles. También uso Astro para sitios orientados a contenidos y StencilJS para Web Components.</p>
+                <p>En el Backend desarrollo con <span className='container__Iam--span'>Node.js</span> usando Express.js y <span className='container__Iam--span'>NestJS</span>, aplicando Clean Architecture y Dependency Injection. Manejo bases de datos relacionales (MySQL, <span className='container__Iam--span'>PostgreSQL</span>) y no relacionales (MongoDB, Firebase), con experiencia en ORM como Prisma. He implementado autenticación con <span className='container__Iam--span'>OAuth 2.0</span> y JWT, incluyendo integración con Microsoft Entra ID en arquitecturas stateless.</p>
 
-                <p>En el Backend, desarrollo con <span className='container__Iam--span'>Node.js</span> usando ExpressJS y <span className='container__Iam--span'>NestJS</span>, aplicando Clean Architecture y Dependency Injection. Manejo bases de datos relacionales (MySQL, PostgreSQL con Prisma) y no relacionales (MongoDB, Firebase). He implementado autenticación con OAuth 2.0 y JWT.</p>
+                <p>Mi stack principal de cloud es <span className='container__Iam--span'>Google Cloud Platform</span> (Cloud Run, Cloud Functions, Cloud Build, IAM, Secret Manager — 3+ años en producción). También he trabajado con Microsoft Azure (Functions, Blob Storage) y conozco los fundamentos y algunos servicios de AWS. Implemento <span className='container__Iam--span'>CI/CD</span> con GitHub Actions y GCP Cloud Build.</p>
 
-                <p>En Cloud Computing, tengo experiencia práctica con <span className='container__Iam--span'>Google Cloud Platform</span> (Cloud Run, Cloud Functions, Cloud Build), Microsoft Azure (Azure Functions, Blob Storage) y AWS. Implemento CI/CD con GitHub Actions y Cloud Build.</p>
-
-                <p>La <span className='container__Iam--span'>IA generativa</span> es parte real de mi trabajo: uso <span className='container__Iam--span'>Claude Code</span> como asistente principal en el desarrollo para acelerar ciclos, revisar arquitectura y mantener calidad de código. También integro <span className='container__Iam--span'>APIs de LLMs</span> (Anthropic, OpenAI) en aplicaciones. Me mantengo activo en el ecosistema de herramientas de desarrollo asistido por IA — he evaluado Cursor y actualmente exploro Antigravity.</p>
+                <p> La <span className='container__Iam--span'>IA generativa</span> es parte real de mi flujo de trabajo: uso <span className='container__Iam--span'>Claude Code</span> como asistente principal en el desarrollo para acelerar ciclos, revisar arquitectura y mantener calidad de código. También integro <span className='container__Iam--span'>APIs de LLMs</span> (Anthropic, OpenAI) directamente en aplicaciones para procesamiento inteligente de datos.</p>
 
             </div>
         </section>
